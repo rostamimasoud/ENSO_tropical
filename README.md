@@ -1,4 +1,4 @@
-# Tropical carbon losses in strong El Niño years and limits of carbon credit buffers
+# El Niño-driven tropical carbon losses outpace forest offset reserves
 
 Code and data for the study by Haidi Yang, Masoud Rostami, Bijan Fallah and Li-Yun Fu.
 
